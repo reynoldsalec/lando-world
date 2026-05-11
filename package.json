@@ -1,0 +1,13 @@
+{
+  "name": "@reynoldsalec/lando-world",
+  "version": "1.0.0",
+  "description": "A Lando plugin that says hello",
+  "keywords": [
+    "lando-plugin"
+  ],
+  "lando": {},
+  "main": "index.js",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
